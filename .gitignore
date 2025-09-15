@@ -1,0 +1,29 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Keys and certificates
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# OS specific files
+.DS_Store
+Thumbs.db
